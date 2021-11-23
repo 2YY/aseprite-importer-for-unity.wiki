@@ -46,6 +46,8 @@ This is your JSON file that exported by Aseprite.
 
 In this area, you can select pivot coords that you want apply to sliced each frames in sprite sheet.
 
+![Select pivot coords](assets/images/getstarted_fig_3a.png)
+
 This coords are **TOP LEFT** coords. (Same as Aseprite)
 
 You can select `X` in the `0` to `frameWidth` range.
