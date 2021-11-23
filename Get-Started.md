@@ -56,9 +56,13 @@ And also, you can select `Y` in the `0` to `frameHeight` range.
 
 `frameWidth` and `frameHeight` will shown when you selected `Text` asset that JSON file that exported by Aseprite in asset selecting area.
 
+![Please refer to choice your pivot coords](assets/images/getstarted_fig_3b.png)
+
 ### Import
 
 When settings are finished, please press `Import` button.
+
+![Finally your settings are done, press import button](assets/images/getstarted_fig_5.png)
 
 Note: If your settings are not finished, `Import` button will disabled. Then, make sure all input fields are filled.
 
