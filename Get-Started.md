@@ -14,7 +14,7 @@ Then, Aseprite Importer window pops up in screen.
 
 In this window, you can see some input fields. Please fill them. Explain below in detail.
 
-### Import setting1: Select Assets
+### Import setting 1: Select Assets
 
 In this area, you can select assets that you want to import Aseprite data. There are 2 assets.
 
