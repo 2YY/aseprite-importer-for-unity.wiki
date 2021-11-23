@@ -10,7 +10,7 @@ Git URL is below.
 
 After Installed, you can see "Window > Aseprite Importer" menu. At first, please click it to open Aseprite Importer window.
 
-![./assets/images/getstarted_fig_1.png](Click Aseprite Importer menu)
+![Click Aseprite Importer menu](assets/images/getstarted_fig_1.png)
 
 Then, Aseprite Importer window pops up in screen.
 
