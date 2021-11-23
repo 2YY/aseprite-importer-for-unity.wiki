@@ -4,7 +4,7 @@ Please use Unity Package Manager. Follow steps in [official document](https://do
 
 Git URL is below.
 
-`https://github.com/2YY/aseprite-importer-for-unity.git`
+`https://github.com/2YY/aseprite-importer-for-unity.git?path=Packages/net.niwaiwai.aseprite_importer`
 
 ## Usage
 
