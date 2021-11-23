@@ -14,7 +14,7 @@ Then, Aseprite Importer window pops up in screen.
 
 In this window, you can see some input fields. Please fill them. Explain below in detail.
 
-### Import setting 1: Select Assets
+### Import setting 1/2: Select Assets
 
 In this area, you can select assets that you want to import Aseprite data. There are 2 assets.
 
@@ -33,3 +33,29 @@ This is your JSON file that exported by Aseprite.
 ##### MUST to Import
 
 - Aseprite Importer for Unity is only support `Array` type as JSON data type in Aseprite export sprite sheet settings. Not working correctly with `Hash` type. 
+
+### Import setting 2/2: Select Pivot Coords
+
+In this area, you can select pivot coords that you want apply to sliced each frames in sprite sheet.
+
+This coords are **TOP LEFT** coords. (Same as Aseprite)
+
+You can select `X` in the `0` to `frameWidth` range.
+
+And also, you can select `Y` in the `0` to `frameHeight` range.
+
+`frameWidth` and `frameHeight` will shown when you selected `Text` asset that JSON file that exported by Aseprite in asset selecting area.
+
+### Import
+
+When settings are finished, please press `Import` button.
+
+Note: If your settings are not finished, `Import` button will disabled. Then, make sure all input fields are filled.
+
+After `Import` button pressed, in Project view in Unity editor, you can see generated animator controller and animation clips. And also texture that you selected is sliced.
+
+Later, If you reimported same sprite sheets, generated ahead of time assets (texture, animator controller, animation clips) are updated but keep same GUID of each assets.
+
+It's mean you don't need reattatch each assets after reimport.
+
+Therefore, you can update your sprite sheets and import as many times as you want.
