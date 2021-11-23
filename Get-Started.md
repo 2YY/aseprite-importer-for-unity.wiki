@@ -2,9 +2,11 @@
 
 Please use Unity Package Manager. Follow steps in [official document](https://docs.unity3d.com/2020.3/Documentation/Manual/upm-ui-giturl.html).
 
-Git URL is below.
+Use below Git URL.
 
 `https://github.com/2YY/aseprite-importer-for-unity.git?path=Packages/net.niwaiwai.aseprite_importer`
+
+Note: `path` GET parameter is required.
 
 ## Usage
 
