@@ -5,7 +5,7 @@ This tool is Unity custom editor. It allows you to import sprite sheets that exp
 "Import" mean,
 
 - Slice a texture based on JSON data that exported from Aseprite.
-  - You can setting same pivot coords to each sliced frames.
+  - At this time, you can setting same pivot coords to each sliced frames.
 - Generate animation clips based on JSON data that exported from Aseprite.
 - Generate animator controller and associate the animation clips.
 
