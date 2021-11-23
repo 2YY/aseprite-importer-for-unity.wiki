@@ -22,6 +22,8 @@ In this window, you can see some input fields. Please fill them. Explain below i
 
 In this area, you can select assets that you want to import Aseprite data. There are 2 assets.
 
+![Select 2 assets](assets/images/getstarted_fig_3.png)
+
 #### 1. `Texture2D` Asset
 
 This is your sprite sheet texture that exported by Aseprite.
