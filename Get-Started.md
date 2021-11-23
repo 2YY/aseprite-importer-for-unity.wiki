@@ -40,6 +40,8 @@ This is your JSON file that exported by Aseprite.
 
 - Aseprite Importer for Unity is only support `Array` type as JSON data type in Aseprite export sprite sheet settings. Not working correctly with `Hash` type. 
 
+![You mast need array type](assets/images/getstarted_fig_4.png)
+
 ### Import setting 2/2: Select Pivot Coords
 
 In this area, you can select pivot coords that you want apply to sliced each frames in sprite sheet.
