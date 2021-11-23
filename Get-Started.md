@@ -14,6 +14,8 @@ After Installed, you can see "Window > Aseprite Importer" menu. At first, please
 
 Then, Aseprite Importer window pops up in screen.
 
+![After clicked, Aseprite Importer window will shown](assets/images/getstarted_fig_2.png)
+
 In this window, you can see some input fields. Please fill them. Explain below in detail.
 
 ### Import setting 1/2: Select Assets
