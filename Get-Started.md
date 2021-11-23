@@ -48,7 +48,7 @@ In this area, you can select pivot coords that you want apply to sliced each fra
 
 ![Select pivot coords](assets/images/getstarted_fig_3a.png)
 
-This coords are **TOP LEFT** coords. (Same as Aseprite)
+This coords are **TOP LEFT** origin. (Same as Aseprite)
 
 You can select `X` in the `0` to `frameWidth` range.
 
