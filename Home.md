@@ -9,7 +9,7 @@ This tool is Unity custom editor. It allows you to import sprite sheets that exp
 - Generate animation clips based on JSON data that exported from Aseprite.
 - Generate animator controller and associate the animation clips.
 
-If re-imported same sprite sheets, generated ahead of time assets (texture, animator controller, animation clips) are updated but keep same GUID of each assets.
+If reimported same sprite sheets, generated ahead of time assets (texture, animator controller, animation clips) are updated but keep same GUID of each assets.
 
 It's mean you don't need reattatch each assets after reimport.
 
